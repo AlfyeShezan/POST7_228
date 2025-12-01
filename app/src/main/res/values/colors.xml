@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#A5D6A7</color>
+    <color name="purple_500">#4CAF50</color>
+    <color name="purple_700">#388E3C</color>
+    <color name="teal_200">#80CBC4</color>
+    <color name="teal_700">#00796B</color>
+    <color name="green_light">#C8E6C9</color>
+    <color name="green_medium">#81C784</color>
+    <color name="green_dark">#43A047</color>
+    <color name="green_darker">#2E7D32</color>
+    <color name="forest_green">#228B22</color>
+    <color name="emerald_green">#2E8B57</color>
+    <color name="hufflepuff_yellow">#FFD700</color>
+    <color name="gryffindor_red">#AE0001</color>
+    <color name="slytherin_green">#2A623D</color>
+    <color name="ravenclaw_blue">#0E1A40</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray_light">#F5F5F5</color>
+    <color name="gray_medium">#9E9E9E</color>
+    <color name="gray_dark">#616161</color>
+</resources>
